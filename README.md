@@ -22,7 +22,7 @@ No personal data: no names, emails or phone numbers.
 
 - Jobs come from each company's official job board feed (Greenhouse, Lever, Ashby, Workable, Recruitee, Personio, Breezy), read with our open-source [company-careers-job-finder](https://github.com/dryrunstudio/company-careers-job-finder). Company details come from Y Combinator's public company list.
 - robots.txt is followed. Sites that turn automated visitors away, and companies that post jobs only on Y Combinator's own job board, are not in the list.
-- Before each list ships we open 30 random rows by hand: the job link works, the title matches, and the job belongs to the company named on the row. In week 51 the first checks found three small companies matched to another company's board; they were removed, and the final 30-row check passed 30 of 30.
+- Before each list ships 30 random rows are checked one by one: the job link works, the title matches, and the job belongs to the company named on the row. In week 51 the first checks found three small companies matched to another company's board; they were removed, and the final 30-row check passed 30 of 30.
 
 Dry Run Studio is a small data studio run with AI tools.
 
